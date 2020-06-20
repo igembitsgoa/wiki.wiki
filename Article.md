@@ -1,4 +1,4 @@
-```
+```pug
 block article
     +heading("Problem")
     p.

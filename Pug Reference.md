@@ -1,8 +1,7 @@
-# The Pug Templating Language
 If you're familiar with HTML, you'll notice that Pug is similar, but much more simplified. 
 
 Here's a sample block of code:
-```
+```pug
 h1 This is a heading.
 p This is a paragraph.
 p.
@@ -21,7 +20,7 @@ p Writing like this is fine.
 But if the paragraph spans multiple lines, you'll have to split it manually. Please make sure the text doesn't flow beyond the width of your screen.
 
 For this, the multi-line syntax is used, shown below.
-```
+```pug
 p.
     This is a multi line paragraph.
 ```

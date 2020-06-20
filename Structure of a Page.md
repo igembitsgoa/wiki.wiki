@@ -1,4 +1,3 @@
-# Structure of a Page
 In this section, we'll look at the structure of a sample page and make some changes that can be submitted later.
 
 Visit [the actual Sample 1 page](https://igembitsgoa.github.io/wiki/Sample1) and then take a look at [the source code for it](https://github.com/igembitsgoa/wiki/blob/master/src/pages/Sample1.pug).
@@ -6,7 +5,7 @@ Visit [the actual Sample 1 page](https://igembitsgoa.github.io/wiki/Sample1) and
 You'll notice correspondence between the code and the page, but also notice that all the details about formatting are neatly hidden away. The build system has been configured to generate all the wrapping code, so you only have to edit this text. Links, colors, animations, everything just works.
 
 The structure looks something like this:
-```
+```pug
 extends ../templates/contents.pug
 
 block headVars
@@ -14,7 +13,7 @@ block headVars
     - var contents = ['Problem', 'Project Design', ...]
 
 block article
-    ...
+    //- ...
 
 append nextButton
     +button("Design")
@@ -25,7 +24,7 @@ append nextButton
     ...
 
 prepend citations
-    ...
+    //- ...
 ```
 
 So there are six major sections, which are described in more detail below.
@@ -53,4 +52,4 @@ More on this in the [citations section](citations.md).
 ### 6. `prepend citations`
 This section is absolutely off limits. Do not touch anything here. Actually you can... it will be over written anyway. Just don't change the warnings in CAPS. That will break things.
 
-Next, we look at a very tiny fraction of the pug language, just enough to edit this wiki. Click [here](pug.md) to proceed.
+Up next: [Pug Reference](https://github.com/igembitsgoa/wiki/wiki/Pug-Reference)
