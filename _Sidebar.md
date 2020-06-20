@@ -1,8 +1,8 @@
-### Contents
-1. [Structure of the Wiki](https://github.com/igembitsgoa/wiki/wiki/structure)
-2. [Intro to Git and Github](https://github.com/igembitsgoa/wiki/wiki/git-github)
-3. [Structure of a Page](https://github.com/igembitsgoa/wiki/wiki/page)
-4. [Git Again: Making and Submitting Changes](https://github.com/igembitsgoa/wiki/wiki/git-again)
+**Contents**
+1. [Structure of the Wiki](https://github.com/igembitsgoa/wiki/wiki/Structure-of-the-Wiki)
+2. [Intro to Git and Github](https://github.com/igembitsgoa/wiki/wiki/Intro-to-Git-and-Github)
+3. [Structure of a Page](https://github.com/igembitsgoa/wiki/wiki/Structure-of-a-Page)
+4. [Making and Submitting Changes](https://github.com/igembitsgoa/wiki/wiki/Making-and-Submitting-Changes)
 5. Links
 6. Citations
 7. Definitions
