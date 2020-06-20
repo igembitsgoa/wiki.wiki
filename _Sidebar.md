@@ -1,8 +1,11 @@
-1. Git
-2. Github
-3. Structure of the Wiki
-4. Text
+### Contents
+1. [Structure of the Wiki](structure.md)
+2. [Intro to Git and Github](git-github.md)
+3. [Structure of a Page](page.md)
+4. [Git Again: Making and Submitting Changes](git-again.md)
 5. Links
 6. Citations
-7. Images
-8. Tables
+7. Definitions
+8. Images
+9. Tables
+10. Buttons
