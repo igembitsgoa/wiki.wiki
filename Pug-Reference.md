@@ -1,6 +1,7 @@
 If you're familiar with HTML, you'll notice that Pug is similar, but much more simplified. 
 
 Here's a sample block of code:
+
 ```pug
 h1 This is a heading.
 p This is a paragraph.
