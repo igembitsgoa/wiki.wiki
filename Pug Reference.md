@@ -27,7 +27,7 @@ p.
 
 If you add a dot after a tag, everything in the next block of code is part of that. So multiple lines will also be read as part of the same paragraph, as long as they are indented properly.
 
-That's all about pug for now. More documentation is available [here](https://pugjs.org/language/attributes.html) for those interested. 
+That's all about pug for now. More documentation is available [here](https://pugjs.org/language/attributes.html), if interested. 
 
 ---
 Up next: [Making and Pushing Changes](https://github.com/igembitsgoa/wiki/wiki/Making-and-Pushing-Changes)
