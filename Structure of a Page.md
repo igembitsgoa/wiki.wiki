@@ -52,4 +52,6 @@ More on this in the [citations section](citations.md).
 ### 6. `prepend citations`
 This section is absolutely off limits. Do not touch anything here. Actually you can... it will be over written anyway. Just don't change the warnings in CAPS. That will break things.
 
+---
+
 Up next: [Pug Reference](https://github.com/igembitsgoa/wiki/wiki/Pug-Reference)

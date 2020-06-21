@@ -29,5 +29,6 @@ If you add a dot after a tag, everything in the next block of code is part of th
 
 That's all about pug for now. More documentation is available [here](https://pugjs.org/language/attributes.html) for those interested. 
 
-In the next section, we look at the structure of the `article` block, which contains the main body of the page. Click [here](article.md) to continue.
+---
+Up next: [Making and Pushing Changes](https://github.com/igembitsgoa/wiki/wiki/Making-and-Pushing-Changes)
 

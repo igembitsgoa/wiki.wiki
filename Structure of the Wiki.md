@@ -12,7 +12,7 @@ pages
     Description.pug
     Design.pug
     Human_Practices.pug
-    ...
+    //- ...
 ```
 The `assets` folder contains images, fonts, etc. some of which will be described in later sections.
 
