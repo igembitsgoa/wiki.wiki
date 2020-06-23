@@ -11,8 +11,9 @@ This guide describes how to edit the iGEM 2020 wiki, along with a short introduc
 6. [Making and Pushing Changes](https://github.com/igembitsgoa/wiki/wiki/6.-Making-and-Pushing-Changes)
 7. [Making a Pull Request](https://github.com/igembitsgoa/wiki/wiki/7.-Making-a-Pull-Request)
 8. [Markdown Reference](https://github.com/igembitsgoa/wiki/wiki/8.-Markdown-Reference)
-9.  [Citations](https://github.com/igembitsgoa/wiki/wiki/9.-Citations)
-10. [Definitions](https://github.com/igembitsgoa/wiki/wiki/11.-Definitions)
+9. [Custom Syntax Tables, Images, Definitions
+](https://github.com/igembitsgoa/wiki/wiki/9.-Custom-Syntax---Tables,-Images,-Definitions)
+10. [Citations](https://github.com/igembitsgoa/wiki/wiki/9.-Citations)
 11. [Images](https://github.com/igembitsgoa/wiki/wiki/12.-Images)
 12. [Tables](https://github.com/igembitsgoa/wiki/wiki/13.-Tables)
 13. [Buttons](https://github.com/igembitsgoa/wiki/wiki/14.-Buttons)

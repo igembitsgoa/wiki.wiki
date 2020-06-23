@@ -6,10 +6,7 @@
 5. [Pug Reference](https://github.com/igembitsgoa/wiki/wiki/5.-Pug-Reference)
 6. [Making and Pushing Changes](https://github.com/igembitsgoa/wiki/wiki/6.-Making-and-Pushing-Changes)
 7. [Making a Pull Request](https://github.com/igembitsgoa/wiki/wiki/7.-Making-a-Pull-Request)
-8. [Formatting Text](https://github.com/igembitsgoa/wiki/wiki/8.-Formatting-Text)
-9. [Links](https://github.com/igembitsgoa/wiki/wiki/9.-Links)
+8. [Markdown Reference](https://github.com/igembitsgoa/wiki/wiki/8.-Markdown-Reference)
+9. [Custom Syntax Tables, Images, Definitions
+](https://github.com/igembitsgoa/wiki/wiki/9.-Custom-Syntax---Tables,-Images,-Definitions)
 10. [Citations](https://github.com/igembitsgoa/wiki/wiki/10.-Citations)
-11. [Definitions](https://github.com/igembitsgoa/wiki/wiki/11.-Definitions)
-12. [Images](https://github.com/igembitsgoa/wiki/wiki/12.-Images)
-13. [Tables](https://github.com/igembitsgoa/wiki/wiki/13.-Tables)
-14. [Buttons](https://github.com/igembitsgoa/wiki/wiki/14.-Buttons)
