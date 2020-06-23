@@ -10,13 +10,12 @@ This guide describes how to edit the iGEM 2020 wiki, along with a short introduc
 5. [Pug Reference](https://github.com/igembitsgoa/wiki/wiki/5.-Pug-Reference)
 6. [Making and Pushing Changes](https://github.com/igembitsgoa/wiki/wiki/6.-Making-and-Pushing-Changes)
 7. [Making a Pull Request](https://github.com/igembitsgoa/wiki/wiki/7.-Making-a-Pull-Request)
-8. [Formatting Text](https://github.com/igembitsgoa/wiki/wiki/8.-Formatting-Text)
-9. [Links](https://github.com/igembitsgoa/wiki/wiki/9.-Links)
-10. [Citations](https://github.com/igembitsgoa/wiki/wiki/10.-Citations)
-11. [Definitions](https://github.com/igembitsgoa/wiki/wiki/11.-Definitions)
-12. [Images](https://github.com/igembitsgoa/wiki/wiki/12.-Images)
-13. [Tables](https://github.com/igembitsgoa/wiki/wiki/13.-Tables)
-14. [Buttons](https://github.com/igembitsgoa/wiki/wiki/14.-Buttons)
+8. [Markdown Reference](https://github.com/igembitsgoa/wiki/wiki/8.-Markdown-Reference)
+9.  [Citations](https://github.com/igembitsgoa/wiki/wiki/9.-Citations)
+10. [Definitions](https://github.com/igembitsgoa/wiki/wiki/11.-Definitions)
+11. [Images](https://github.com/igembitsgoa/wiki/wiki/12.-Images)
+12. [Tables](https://github.com/igembitsgoa/wiki/wiki/13.-Tables)
+13. [Buttons](https://github.com/igembitsgoa/wiki/wiki/14.-Buttons)
 
 ### Getting Started
 We'll need the following software installed on your system. 
