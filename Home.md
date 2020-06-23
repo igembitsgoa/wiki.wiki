@@ -12,7 +12,7 @@ This guide describes how to edit the iGEM 2020 wiki, along with a short introduc
 7. [Making a Pull Request](https://github.com/igembitsgoa/wiki/wiki/7.-Making-a-Pull-Request)
 8. [Custom Syntax Tables, Images, Definitions
 ](https://github.com/igembitsgoa/wiki/wiki/8.-Custom-Syntax---Tables,-Images,-Definitions)
-10. [Citations](https://github.com/igembitsgoa/wiki/wiki/9.-Citations)
+9. [Citations](https://github.com/igembitsgoa/wiki/wiki/9.-Citations)
 
 ### Getting Started
 We'll need the following software installed on your system. 

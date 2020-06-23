@@ -8,4 +8,4 @@
 7. [Making a Pull Request](https://github.com/igembitsgoa/wiki/wiki/7.-Making-a-Pull-Request)
 8. [Custom Syntax: Tables, Images and Definitions
 ](https://github.com/igembitsgoa/wiki/wiki/8.-Custom-Syntax---Tables,-Images,-Definitions)
-10. [Citations](https://github.com/igembitsgoa/wiki/wiki/9.-Citations)
+9. [Citations](https://github.com/igembitsgoa/wiki/wiki/9.-Citations)
